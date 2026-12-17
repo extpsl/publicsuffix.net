@@ -1,6 +1,6 @@
 # publicsuffix.net
 
-publicsuffix.net is owned and controlled by @pencilnav for research and testing purposes related to the Public Suffix List and it's downstream use.
+publicsuffix.net is owned and controlled by @pencilnav (https://pencilnav.dev) for research and testing purposes related to the Public Suffix List and it's downstream use.
 
 It is not affiliated, nor operated by the official Public Suffix List project (https://publicsuffix.org).
 
